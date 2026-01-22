@@ -1,0 +1,127 @@
+body{
+    background-color: rgb(12, 6, 43);
+    font-family: system-ui, sans-serif;
+    margin: 0%;
+}
+
+h1{
+    text-shadow: 1px 1px 5px rgb(139, 128, 243);
+    margin-top: 0%;
+    text-align: center;
+}
+
+h2{
+    font-size: 3em;
+    color: #ffffff;
+    margin: 0% 0% 0% 0%;
+    padding-bottom: 6rem;
+    padding-top: 5%; 
+    text-align: center;
+    text-shadow: 1px 1px 5px rgb(139, 128, 243);
+   
+}
+
+h3{
+    font-family: Courier New;
+    color: #ffffff;
+    padding: 0%;
+    margin: 0%;
+    text-shadow: 1px 1px 2px rgb(12, 6, 43);
+}
+
+p{
+    padding: 0%;
+    margin: 0%; 
+    color: #ffffff;
+    text-shadow: 1px 1px 2px rgb(12, 6, 43);
+    font-size: large;
+}
+
+*.wrapper{
+    padding-bottom: 5rem;
+    
+
+}
+
+.main_header{
+    color: #ffffff;
+    background-color: rgb(19, 17, 17);
+    padding-block: 4rem;
+}
+
+.header_content{
+    font-family: Courier New;
+    font-size: 2em;
+    padding: 0%;
+    margin: 0%;
+}
+
+.products{
+    width: 250px;
+    
+}
+
+.card-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0%;
+    gap: 3em;
+    height: auto;
+    width: auto;
+    padding: 0%;
+}
+
+.card-container > img{
+    height: 200px;
+    width: 300px;
+    padding: 0%;
+    margin: 0%;
+    border-radius: 30%;
+    border-style: solid;
+    border-color: #ffffff;
+    box-shadow: 0px 0px 50px 0px rgb(12, 6, 43);
+}
+
+article{
+    width: 320px; 
+    padding: 20px;
+}
+
+#card-one{
+    flex-direction: column;
+    height: 500px;
+    width: 400px;
+    text-align: center;
+    border-radius: 10%;
+    background-color: rgb(72, 209, 164);
+    box-shadow: 0px 0px 50px 0px aquamarine;;
+    border: rgb(255, 127, 255);
+    border-style: solid;
+    
+}
+
+#card-two{
+    flex-direction: column;
+    height: 500px;
+    width: 400px;
+    text-align: center;
+    border-radius: 10%;
+    background-color: rgb(127, 140, 255);
+    box-shadow: 0px 0px 50px 0px rgb(139, 128, 243);
+    border: aquamarine;
+    border-style: solid;
+}
+
+#card-three{
+    flex-direction: column;
+    height: 500px;
+    width: 400px;
+    text-align: center;
+    border-radius: 10%;
+    background-color: rgb(255, 127, 255);
+    box-shadow: 0px 0px 50px 0px rgb(255, 127, 255);
+    border: rgb(127, 140, 255);
+    border-style: solid;
+}
+
